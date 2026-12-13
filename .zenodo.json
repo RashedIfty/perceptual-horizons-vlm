@@ -1,0 +1,37 @@
+{
+  "title": "Code and data for: Testing the perception range, fault sensitivity and safeguards of vision-language models for pedestrian detection in autonomous driving",
+  "upload_type": "software",
+  "description": "Code, question lists with reference labels, model outputs and fault-injection logs for the manuscript \"Testing the perception range, fault sensitivity and safeguards of vision-language models for pedestrian detection in autonomous driving\" (submitted to Scientific Reports). Seven open vision-language models are tested as pedestrian detectors on 3,359 nuScenes front-camera frames: perception range, label-free metamorphic tests, statistical fault injection and safeguards calibrated by conformal risk control.",
+  "creators": [
+    {
+      "name": "Ifty, Rashedul Arefin",
+      "affiliation": "University of Tsukuba, Graduate School of Science and Technology, Degree Programs in Systems and Information Engineering, Tsukuba, Japan",
+      "orcid": "0009-0002-1550-3180"
+    },
+    {
+      "name": "Ifaz, Nasif Shahriar",
+      "affiliation": "Military Institute of Science and Technology (MIST), Department of Computer Science and Engineering, Dhaka, Bangladesh"
+    },
+    {
+      "name": "Tarin, Fatema Mostafa",
+      "affiliation": "Multimedia University, Faculty of Engineering, Melaka, Malaysia"
+    },
+    {
+      "name": "Tusher, Ekramul Haque",
+      "affiliation": "Universiti Malaysia Pahang Al-Sultan Abdullah, Faculty of Computing, Pekan, Pahang, Malaysia"
+    },
+    {
+      "name": "Suppiah, Yasothei",
+      "affiliation": "Multimedia University, Centre for Advanced Mechanical and Green Technology and Centre of Excellence for Robotics and Sensing Technologies, Melaka, Malaysia"
+    }
+  ],
+  "keywords": [
+    "embodied AI testing",
+    "vision-language models",
+    "autonomous driving",
+    "metamorphic testing",
+    "fault injection",
+    "conformal risk control"
+  ],
+  "license": "MIT"
+}

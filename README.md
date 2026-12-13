@@ -1,8 +1,8 @@
-# Perceptual horizons and silent failures of vision-language models in autonomous driving
+# Testing the perception range, fault sensitivity and safeguards of vision-language models for pedestrian detection in autonomous driving
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24507275.svg)](https://doi.org/10.5281/zenodo.24507275)
 
-Code and data for the manuscript *Perceptual horizons and silent failures of vision-language models in autonomous driving* (Rashedul Arefin Ifty and Nasif Shahriar Ifaz; submitted to *Scientific Reports*).
+Code and data for the manuscript *Testing the perception range, fault sensitivity and safeguards of vision-language models for pedestrian detection in autonomous driving* (Rashedul Arefin Ifty, Nasif Shahriar Ifaz, Fatema Mostafa Tarin, Ekramul Haque Tusher and Yasothei Suppiah; submitted to *Scientific Reports*).
 
 The study tests seven open vision-language models (VLMs) as pedestrian detectors on 3,359 nuScenes front-camera frames:
 
@@ -10,6 +10,14 @@ The study tests seven open vision-language models (VLMs) as pedestrian detectors
 - **T2 label-free metamorphic tests:** paraphrase, mirror and zoom consistency, validated against the reference labels.
 - **T3 statistical fault injection:** fp16 bit flips in activations and weights of the vision encoder and the language model, with and without range restriction (Ranger).
 - **T4 safeguards:** unaided model, VCD, Zoom-OR, a fused zoom (FZ/GFZ), and re-implementations of ViCrop, UG-Search and SEE, all calibrated by conformal risk control to the same miss rate.
+
+## Authors
+
+1. Rashedul Arefin Ifty (corresponding author; ORCID [0009-0002-1550-3180](https://orcid.org/0009-0002-1550-3180)), Degree Programs in Systems and Information Engineering, Graduate School of Science and Technology, University of Tsukuba, Tsukuba, Japan
+2. Nasif Shahriar Ifaz, Department of Computer Science and Engineering, Military Institute of Science and Technology (MIST), Dhaka, Bangladesh
+3. Fatema Mostafa Tarin, Faculty of Engineering, Multimedia University, Melaka, Malaysia
+4. Ekramul Haque Tusher, Faculty of Computing, Universiti Malaysia Pahang Al-Sultan Abdullah, Pekan, Pahang, Malaysia
+5. Yasothei Suppiah (corresponding author), Centre for Advanced Mechanical and Green Technology, and Centre of Excellence for Robotics and Sensing Technologies, Multimedia University, Melaka, Malaysia
 
 ## Repository layout
 
@@ -49,4 +57,4 @@ Software: Python 3.11+, PyTorch, Hugging Face Transformers 4.57.1 (GPU runs), pa
 
 ## Citation
 
-Please cite the article once published; citation details will be added here. To cite this code and data, use the Zenodo archive: https://doi.org/10.5281/zenodo.24507275 (all versions).
+Please cite the article once published; citation details will be added here. To cite this code and data, use the Zenodo archive: https://doi.org/10.5281/zenodo.24507275 (all versions); citation metadata are in `CITATION.cff`.
