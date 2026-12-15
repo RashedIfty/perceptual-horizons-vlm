@@ -13,7 +13,7 @@ The study tests seven open vision-language models (VLMs) as pedestrian detectors
 
 ## Authors
 
-1. Rashedul Arefin Ifty (ORCID [0009-0002-1550-3180](https://orcid.org/0009-0002-1550-3180)), Department of Computer Science and Engineering, International Islamic University Chittagong (IIUC), Kumira, Chattogram, Bangladesh
+1. Rashedul Arefin Ifty (ORCID [0009-0002-1550-3180](https://orcid.org/0009-0002-1550-3180)), Degree Programs in Systems and Information Engineering, Graduate School of Science and Technology, University of Tsukuba, Tsukuba, Japan
 2. Nasif Shahriar Ifaz, Department of Computer Science and Engineering, Military Institute of Science and Technology (MIST), Dhaka, Bangladesh
 3. Fatema Mostafa Tarin, Faculty of Engineering, Multimedia University, Melaka, Malaysia
 4. Ekramul Haque Tusher, Faculty of Computing, Universiti Malaysia Pahang Al-Sultan Abdullah, Pekan, Pahang, Malaysia
