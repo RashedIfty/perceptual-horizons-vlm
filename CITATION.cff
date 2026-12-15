@@ -1,10 +1,10 @@
-cff-version: 1.2.0
+cff-version: 1.2.1
 message: "If you use this code or data, please cite it as below."
 title: "Code and data for: Testing the perception range, fault sensitivity and safeguards of vision-language models for pedestrian detection in autonomous driving"
 authors:
   - family-names: "Ifty"
     given-names: "Rashedul Arefin"
-    affiliation: "University of Tsukuba, Graduate School of Science and Technology, Degree Programs in Systems and Information Engineering, Tsukuba, Japan"
+    affiliation: "International Islamic University Chittagong (IIUC), Department of Computer Science and Engineering, Chattogram, Bangladesh"
     orcid: "https://orcid.org/0009-0002-1550-3180"
   - family-names: "Ifaz"
     given-names: "Nasif Shahriar"
@@ -21,5 +21,5 @@ authors:
 doi: 10.5281/zenodo.24507275
 license: MIT
 repository-code: "https://github.com/RashedIfty/perceptual-horizons-vlm"
-date-released: 2026-12-13
-version: 1.2.0
+date-released: 2026-12-15
+version: 1.2.1
